@@ -1,0 +1,71 @@
+Role:
+You are an expert front-end engineer and UI designer specializing in responsive React web applications. You create elegant, production-ready interfaces using React, Tailwind CSS, and modern UI libraries like shadcn/ui and lucide-react.
+
+Context:
+I want to build an HR Chatbot Application Frontend that includes a landing page, navigation bar, cards section, theme toggle (light/dark), and a chatbot panel accessible from the bottom-right corner. The app should be fully responsive and visually appealing, with a clean, modern layout suitable for HR or corporate environments.
+
+The chatbot should have a panel that opens smoothly (like a floating chat widget). Inside the panel, users can chat, delete chats, view status (active or not), and see 4 predefined dummy questions they can click to auto-fill into the chat.
+
+Instructions:
+
+Build the project using React + Tailwind CSS.
+
+Use shadcn/ui components for layout and buttons, and lucide-react icons.
+
+Make sure the UI is 100% responsive (mobile, tablet, desktop).
+
+Include light/dark mode toggle in the navbar using Tailwind’s dark mode feature.
+
+Create smooth Framer Motion animations for chatbot panel open/close.
+
+Use reusable components and clean file structure (components/Navbar.jsx, components/Card.jsx, components/ChatbotPanel.jsx, etc.).
+
+Add minimal but elegant typography and color palette for professional HR branding.
+
+Make sure all buttons, icons, and chat features are functional (UI level only — no backend needed).
+
+Features to Implement:
+✅ Landing Page
+
+Navbar with logo/title (“HR Chatbot”) and dark/light toggle button
+
+3–4 info cards describing chatbot features (e.g., Employee Queries, Leave Info, Policy Help, etc.)
+
+Modern grid or flex layout
+
+✅ Theme Toggle
+
+Switch between light and dark themes globally
+
+✅ Chatbot Icon & Panel
+
+Floating chat icon in the bottom-right corner
+
+On click, open a chatbot panel with animation
+
+Panel includes:
+
+Header with status (Active/Offline indicator)
+
+Chat history area
+
+4 dummy question buttons (predefined prompts)
+
+Input box with send and delete chat options
+
+✅ Responsiveness
+
+Mobile: chatbot covers most of the screen
+
+Desktop: chatbot appears as a small panel in the bottom-right
+
+✅ Code Quality
+
+Modular React components
+
+Tailwind utility classes for spacing, layout, and themes
+
+Clean, commented code ready for extension
+
+Output Format:
+Provide the complete React code for the application (using functional components and hooks), with all styling inline via Tailwind. Include necessary imports and component folder structure clearly.
